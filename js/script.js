@@ -465,14 +465,14 @@ function openReviewModal(casinoId) {
     const content = document.getElementById('reviewModalContent');
 
     const reviews = {
-        'lili-bet': {
-            name: 'LiliBet Casino',
+        'ozoon': {
+            name: 'Ozoon Casino',
             rating: '9.9/10',
-            quickVerdict: 'LiliBet Casino reigns as our #1 choice for 2026, combining cutting-edge AI technology with industry-leading bonuses and instant payouts. Perfect for both beginners seeking guidance and experienced players demanding premium features.',
+            quickVerdict: 'Ozoon Casino reigns as our #1 choice for 2026, combining cutting-edge AI technology with industry-leading bonuses and instant payouts. Perfect for both beginners seeking guidance and experienced players demanding premium features.',
             bonuses: {
-                welcome: '250% up to $3,000 + 200 Free Spins',
+                welcome: '250% up to $3,500 + 400 Free Spins',
                 wageringRequirement: '30x bonus',
-                minDeposit: '$25',
+                minDeposit: '$15',
                 features: [
                     'Weekly reload bonuses up to 100%',
                     'Cashback program - 10% weekly',
@@ -503,7 +503,7 @@ function openReviewModal(casinoId) {
                 '+ 70 more providers'
             ],
             pros: [
-                'Industry-leading 250% welcome bonus up to $3,000',
+                'Industry-leading 250% welcome bonus up to $3,500',
                 'Instant crypto withdrawals (under 10 minutes)',
                 'AI-powered game recommendation engine',
                 'Award-winning 24/7 live chat support',
@@ -1012,7 +1012,7 @@ function openReviewModal(casinoId) {
         }
     };
 
-    const review = reviews?.[casinoId] ?? reviews['lili-bet'];
+    const review = reviews?.[casinoId] ?? reviews['ozoon'];
 
     if (content) {
         let reviewHTML = `
