@@ -503,14 +503,68 @@ function openReviewModal(casinoId) {
                 '+ 70 more providers'
             ],
             pros: [
-                'Industry-leading 250% welcome bonus up to $3,500',
+                'Industry-leading 100% welcome bonus up to $1,000',
                 'Instant crypto withdrawals (under 10 minutes)',
                 'AI-powered game recommendation engine',
                 'Award-winning 24/7 live chat support',
                 '3,500+ games from 80+ top-tier providers',
                 'Advanced beginner-friendly interface with tutorials',
                 'Multiple cryptocurrency payment options',
-                'Exclusive March 2026 game releases',
+                'Exclusive December 2026 game releases',
+                'VIP program with personalized rewards',
+                'Low wagering requirements (30x)'
+            ],
+            cons: [
+                'Premium features may overwhelm absolute beginners initially',
+                'Higher minimum deposit requirement for maximum bonus'
+            ]
+        },
+        'goldenplay': {
+            name: 'GoldenPlay',
+            rating: '9.3/10',
+            quickVerdict: 'GoldenPlay is a top-tier online casino offering an intuitive AI-enhanced interface, industry-leading 100% welcome bonus, instant withdrawals, and award-winning customer support. Updated December 2026 with new exclusive game library.',
+            bonuses: {
+                welcome: '100% up to $1,000 + 100 Free Spins',
+                wageringRequirement: '30x bonus',
+                minDeposit: '$15',
+                features: [
+                    'Weekly reload bonuses up to 100%',
+                    'Cashback program - 10% weekly',
+                    'VIP personalized bonus packages',
+                    'Birthday bonus - up to $500',
+                    'No wagering free spins available'
+                ]
+            },
+            paymentMethods: {
+                deposits: ['Visa/Mastercard', 'PayPal', 'Skrill', 'Neteller', 'Bitcoin', 'Ethereum', 'Litecoin', 'Bank Transfer', 'Apple Pay'],
+                withdrawals: ['Same as deposit methods'],
+                withdrawalTime: 'Instant (Crypto) / 24-48 hours (E-wallets) / 3-5 days (Cards)',
+                limits: 'Min: $10 / Max: $10,000 per transaction'
+            },
+            softwareProviders: [
+                'NetEnt',
+                'Microgaming',
+                'Pragmatic Play',
+                'Evolution Gaming',
+                'Play\'n GO',
+                'Yggdrasil',
+                'Red Tiger',
+                'Quickspin',
+                'Big Time Gaming',
+                'Push Gaming',
+                'NoLimit City',
+                'Hacksaw Gaming',
+                '+ 70 more providers'
+            ],
+            pros: [
+                'Industry-leading 100% welcome bonus up to $1,000',
+                'Instant crypto withdrawals (under 10 minutes)',
+                'AI-powered game recommendation engine',
+                'Award-winning 24/7 live chat support',
+                '3,500+ games from 80+ top-tier providers',
+                'Advanced beginner-friendly interface with tutorials',
+                'Multiple cryptocurrency payment options',
+                'Exclusive December 2026 game releases',
                 'VIP program with personalized rewards',
                 'Low wagering requirements (30x)'
             ],
